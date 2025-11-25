@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiamondCut Motors</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/login.css" />
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <form class="container" onsubmit="(e) => e.preventDefault()">
+        <h2>SIGN UP</h2>
+        <div>
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Username"
+          />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email" placeholder="Email" />
+        </div>
+        <div>
+          <label for="phone">Phone Number</label>
+          <input
+            type="text"
+            id="phone"
+            name="phone"
+            placeholder="Phone Number"
+          />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Password"
+          />
+        </div>
+        <div>
+          <label for="confirm">Confirm Password</label>
+          <input
+            type="password"
+            id="confirm"
+            name="confirm"
+            placeholder="Confirm Password"
+          />
+        </div>
+        <div>
+          <span>
+            <input type="checkbox" id="agree" name="agree" />
+            <label for="agree"> I agree to all terms and conditions </label>
+          </span>
+        </div>
+        <button type="button" onclick="signup()">SIGN UP</button>
+        <div class="error"></div>
+      </form>
+      <footer></footer>
+    </main>
+    <img src="./assets/login register/Register - Login.jpeg" alt="bg" />
+  </body>
+  <script src="./scripts/main.js"></script>
+  <script src="./scripts/login.js"></script>
+</html>

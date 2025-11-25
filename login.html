@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiamondCut Motors</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/login.css" />
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <form class="container" onsubmit="(e) => e.preventDefault()">
+        <h2>LOGIN</h2>
+        <div>
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Username"
+          />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Password"
+          />
+        </div>
+        <div>
+          <span>
+            <input type="checkbox" id="remember" name="remember" />
+            <label for="remember">Remember Me</label>
+          </span>
+          <a href="#">Forgot password?</a>
+        </div>
+        <button type="button" onclick="login()">LOGIN</button>
+        <p>
+          Not registered yet?
+          <a href="./signup.html">create account</a>
+        </p>
+        <div class="error"></div>
+      </form>
+      <footer></footer>
+    </main>
+    <img src="./assets/login register/Register - Login.jpeg" alt="bg" />
+  </body>
+  <script src="./scripts/main.js"></script>
+  <script src="./scripts/login.js"></script>
+</html>
